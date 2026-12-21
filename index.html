@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Star Fashion Sadipur | Ladies Ethnic Wear & Kids Wear</title>
+<meta name="description" content="Star Fashion Sadipur – Salwar Suits, Lehengas, Sharara, Kurtis, Palazzo, Pajama and Kids Wear (0–6 years). Shop ladies ethnic fashion online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar">✨ Free delivery on orders above ₹999 &nbsp;•&nbsp; Use code <b>STAR10</b> for 10% off &nbsp;•&nbsp; Cash on Delivery available</div>
+
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+    <a href="#/home" class="logo" aria-label="Star Fashion Sadipur home">
+      <svg viewBox="0 0 48 48" class="logo-star" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7c873"/><stop offset="1" stop-color="#b8892f"/></linearGradient></defs><path fill="url(#lg)" d="M24 3l6.2 13.3 14.6 1.7-10.8 9.9 2.9 14.4L24 35.1 11.1 42.3 14 27.9 3.2 18l14.6-1.7z"/></svg>
+      <span><b>Star Fashion</b><small>SADIPUR</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/home" data-r="home">Home</a>
+      <a href="#/shop" data-r="shop">Shop</a>
+      <div class="dd">
+        <a href="#/shop" data-r="cat">Categories ▾</a>
+        <div class="dd-menu" id="ddMenu"></div>
+      </div>
+      <a href="#/about" data-r="about">About</a>
+      <a href="#/contact" data-r="contact">Contact</a>
+      <a href="#/admin" data-r="admin" class="nav-admin">Admin</a>
+    </nav>
+    <div class="h-actions">
+      <form class="search" id="searchForm"><input id="searchInput" placeholder="Search suits, lehenga, kurti…" aria-label="Search"><button aria-label="Search">⌕</button></form>
+      <a href="#/wishlist" class="icon-btn" title="Wishlist">♡<span class="bubble" id="wishCount">0</span></a>
+      <a href="#/account" class="icon-btn" title="My Account" id="accBtn">👤</a>
+      <a href="#/cart" class="icon-btn cart-btn" title="Cart">🛍<span class="bubble" id="cartCount">0</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo foot-logo"><svg viewBox="0 0 48 48" class="logo-star"><path fill="#e7c873" d="M24 3l6.2 13.3 14.6 1.7-10.8 9.9 2.9 14.4L24 35.1 11.1 42.3 14 27.9 3.2 18l14.6-1.7z"/></svg><span><b>Star Fashion</b><small>SADIPUR</small></span></div>
+      <p>Ladies ethnic wear and little girls' outfits (0–6 years) – handpicked salwar suits, lehengas, shararas, kurtis, palazzos and pajamas.</p>
+    </div>
+    <div><h4>Shop</h4><div id="footCats"></div></div>
+    <div><h4>Help</h4><a href="#/account">My Account</a><a href="#/cart">Cart</a><a href="#/wishlist">Wishlist</a><a href="#/about">About Us</a><a href="#/contact">Contact Us</a></div>
+    <div><h4>Reach Us</h4>
+      <p>📍 Ward No. 07, Mohalla Paschim, Anwaar Chowk, Saidpur, District Budaun, Uttar Pradesh – 243725</p>
+      <p>📞 <a href="tel:+917983525376">+91 79835 25376</a></p>
+      <p>✉️ <a href="mailto:iamfaizkhan11@gmail.com">iamfaizkhan11@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Star Fashion Sadipur. All rights reserved.</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/917983525376" target="_blank" rel="noopener" title="Chat on WhatsApp">💬</a>
+<div class="modal" id="modal"><div class="modal-box" id="modalBox"></div></div>
+<div class="toasts" id="toasts"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
