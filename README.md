@@ -1,4 +1,4 @@
-STAR FASHION SADIPUR – Online Clothing Store
+STAR FASHION SAIDPUR – Online Clothing Store
 ============================================
 Ladies ethnic wear + Kids wear (0–6 years)
 
