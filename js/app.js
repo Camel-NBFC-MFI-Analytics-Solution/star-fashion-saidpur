@@ -1,7 +1,7 @@
-/* ================= Star Fashion Sadipur – Store Engine ================= */
+/* ================= Star Fashion Saidpur – Store Engine ================= */
 (() => {
 "use strict";
-const STORE = "Star Fashion Sadipur";
+const STORE = "Star Fashion Saidpur";
 const K = {prod:"sfs_products",cat:"sfs_categories",users:"sfs_users",sess:"sfs_session",cart:"sfs_cart",orders:"sfs_orders",wish:"sfs_wish",msgs:"sfs_messages",admin:"sfs_admin",adminSess:"sfs_admin_session",ver:"sfs_version"};
 const VERSION = "1.0";
 const COUPONS = {STAR10:{type:"pct",val:10,label:"10% off"}, WELCOME100:{type:"flat",val:100,min:999,label:"₹100 off on ₹999+"}};
@@ -263,7 +263,7 @@ function product(r) {
         <span>Colour</span><div>${esc(p.color || "-")}</div><span>Fabric</span><div>${esc(p.fabric || "-")}</div>
         <span>Category</span><div>${esc(catName(p.cat))}</div><span>Delivery</span><div>Free above ${inr(FREE_SHIP)} • COD available</div>
       </div>
-      <a class="btn ghost sm" target="_blank" rel="noopener" href="https://wa.me/917983525376?text=${encodeURIComponent("Hi Star Fashion Sadipur, I'm interested in: " + p.name + " (" + inr(p.price) + ")")}">💬 Ask on WhatsApp</a>
+      <a class="btn ghost sm" target="_blank" rel="noopener" href="https://wa.me/917983525376?text=${encodeURIComponent("Hi Star Fashion Saidpur, I'm interested in: " + p.name + " (" + inr(p.price) + ")")}">💬 Ask on WhatsApp</a>
     </div></div>
     ${rel.length ? `<div class="section" style="padding-top:10px"><div class="sec-head"><h2>You May Also Like</h2></div><div class="grid">${rel.map(card).join("")}</div></div>` : ""}
   </div>`;
@@ -339,7 +339,7 @@ function checkout() {
     const U = get(K.users, []); const me = U.find(x => x.email === u.email); me.phone = f.phone; me.address = {line: f.line, city: f.city, state: f.state, pin: f.pin}; set(K.users, U);
     set(K.cart, []); sessionStorage.removeItem("sfs_coupon"); refreshHeader();
     app.innerHTML = `<div class="wrap empty fade"><div class="e">🎉</div><h2 class="serif" style="color:var(--maroon)">Order Placed Successfully!</h2><p>Order ID <b>${order.id}</b> • Total <b>${inr(order.total)}</b> • ${esc(order.pay)}</p><p class="muted">We will confirm your order on ${esc(f.phone)} shortly.</p>
-      <div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap"><a class="btn" href="#/account">View My Orders</a><a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/917983525376?text=${encodeURIComponent(`Hi, I placed order ${order.id} for ${inr(order.total)} on Star Fashion Sadipur.`)}">💬 Confirm on WhatsApp</a></div></div>`;
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap"><a class="btn" href="#/account">View My Orders</a><a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/917983525376?text=${encodeURIComponent(`Hi, I placed order ${order.id} for ${inr(order.total)} on Star Fashion Saidpur.`)}">💬 Confirm on WhatsApp</a></div></div>`;
   };
 }
 
@@ -349,7 +349,7 @@ function account(r) {
   if (!u) {
     let mode = "login";
     const draw = () => {
-      app.innerHTML = `<div class="wrap"><div class="auth fade"><h2>${mode === "login" ? "Welcome Back" : "Create Account"}</h2><p class="muted" style="text-align:center">${mode === "login" ? "Login to track orders & checkout faster" : "Join Star Fashion Sadipur"}</p>
+      app.innerHTML = `<div class="wrap"><div class="auth fade"><h2>${mode === "login" ? "Welcome Back" : "Create Account"}</h2><p class="muted" style="text-align:center">${mode === "login" ? "Login to track orders & checkout faster" : "Join Star Fashion Saidpur"}</p>
         <div class="seg"><button class="${mode === "login" ? "on" : ""}" data-m="login">Login</button><button class="${mode === "reg" ? "on" : ""}" data-m="reg">Register</button></div>
         <form id="auF">${mode === "reg" ? `<div class="fg"><label class="lb">Full Name</label><input class="inp" name="name" required></div><div class="fg"><label class="lb">Mobile</label><input class="inp" name="phone" required pattern="[0-9]{10}" title="10-digit mobile"></div>` : ""}
           <div class="fg"><label class="lb">Email</label><input class="inp" type="email" name="email" required></div>
@@ -389,11 +389,11 @@ function wishPage() {
 function about() {
   const cs = cats();
   const info = {"salwar-suit": "Cotton, georgette & festive salwar kameez with dupatta – for daily wear, office and family functions.", lehenga: "Bridal & party lehenga cholis with zari, zardozi and sequin work in rich reds, maroons and pastels.", sharara: "Mirror-work, gota and embroidered sharara sets – the favourite pick for haldi, mehndi and Eid.", kurti: "Printed, block-print and solid kurtis in breathable cotton and rayon for everyday comfort.", palazzo: "Wide-leg, flowy palazzos in prints and solids that pair beautifully with any kurti.", pajama: "Soft cotton night suits and lounge pajamas for restful sleep and relaxed days at home.", kids: "Gentle-fabric ethnic wear for baby girls and little girls from 0 to 6 years – frocks, lehengas and kurta sets."};
-  app.innerHTML = band("About Star Fashion Sadipur", "Ladies ethnic wear & little girls' fashion – from Saidpur to your doorstep", "Home / About") + `
+  app.innerHTML = band("About Star Fashion Saidpur", "Ladies ethnic wear & little girls' fashion – from Saidpur to your doorstep", "Home / About") + `
   <section class="section"><div class="wrap about-grid">
     <img src="images/hero.jpg" alt="Our collection">
     <div><span class="orn">✦ OUR STORY ✦</span><h2 class="serif" style="font-size:34px;color:var(--maroon);margin-bottom:14px">Celebrating every woman, every occasion</h2>
-      <p>Star Fashion Sadipur is a ladies-only ethnic clothing store from Saidpur, District Budaun. We bring together the outfits women actually look for – comfortable everyday kurtis and suits, statement shararas for festivals, and stunning lehengas for the big day.</p>
+      <p>Star Fashion Saidpur is a ladies-only ethnic clothing store from Saidpur, District Budaun. We bring together the outfits women actually look for – comfortable everyday kurtis and suits, statement shararas for festivals, and stunning lehengas for the big day.</p>
       <p class="mt">Every design is selected for its fabric, finishing and fit. We check each piece before dispatch, keep prices honest, and offer Cash on Delivery so you can shop with confidence. And for your little princess, we carry soft, skin-friendly ethnic wear from newborn to 6 years.</p>
       <div class="hero-stats" style="color:var(--ink)"><div><b style="color:var(--maroon)">${products().length}+</b><span>Designs</span></div><div><b style="color:var(--maroon)">${cs.length}</b><span>Categories</span></div><div><b style="color:var(--maroon)">0–6</b><span>Years kids range</span></div></div>
     </div></div></section>
@@ -410,7 +410,7 @@ function about() {
 function contact() {
   const addr = "Ward No. 07, Mohalla Paschim, Anwaar Chowk, Saidpur, District Budaun, Uttar Pradesh – 243725";
   app.innerHTML = band("Contact Us", "We'd love to help you find the perfect outfit", "Home / Contact") + `<section class="section"><div class="wrap contact-grid">
-    <div class="cinfo"><h2 class="serif">Star Fashion Sadipur</h2><p style="opacity:.85">Visit our store, call or WhatsApp us for orders, sizes and custom requests.</p>
+    <div class="cinfo"><h2 class="serif">Star Fashion Saidpur</h2><p style="opacity:.85">Visit our store, call or WhatsApp us for orders, sizes and custom requests.</p>
       <div class="it"><i>📍</i><div><b>Address</b><br>${addr}</div></div>
       <div class="it"><i>📞</i><div><b>Phone / WhatsApp</b><br><a href="tel:+917983525376">+91 79835 25376</a></div></div>
       <div class="it"><i>✉️</i><div><b>Email</b><br><a href="mailto:iamfaizkhan11@gmail.com">iamfaizkhan11@gmail.com</a></div></div>
