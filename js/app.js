@@ -138,7 +138,7 @@ function home() {
     <div class="fade">
       <span class="eyebrow">NEW FESTIVE COLLECTION ${new Date().getFullYear()}</span>
       <h1>Grace in every <em>thread</em>,<br>style in every star.</h1>
-      <p>Discover hand-picked salwar suits, bridal lehengas, shararas, kurtis, palazzos & cosy pajamas – plus adorable outfits for little girls up to 6 years.</p>
+      <p>Discover hand-picked salwar suits, bridal lehengas, shararas, kurtis, palazzos & cosy pajamas – plus adorable outfits for little Childs up to 6 years.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#/shop" class="btn gold">Shop Collection →</a><a href="#/shop/lehenga" class="btn ghost">Bridal Lehengas</a></div>
       <div class="hero-stats"><div><b>${P.length}+</b><span>Designs</span></div><div><b>${cs.length}</b><span>Categories</span></div><div><b>COD</b><span>Available</span></div></div>
     </div>
